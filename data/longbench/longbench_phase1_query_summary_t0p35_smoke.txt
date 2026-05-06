@@ -1,0 +1,11 @@
+=== LongBench Phase 1 (Query-Conditioned) ===
+rows=5
+similarity_threshold=0.35
+embedding_model=all-MiniLM-L6-v2
+total_tokens_before=136575
+total_tokens_after=20678
+overall_token_reduction_pct=84.8596
+mean_tokens_saved_pct=84.4040
+acc_full_proxy=0.2000
+acc_pruned_proxy=0.2000
+acc_proxy_delta=+0.0000

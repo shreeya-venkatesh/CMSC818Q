@@ -1,0 +1,4 @@
+split=train_sft
+n=2
+total_tokens=2101
+mean_tokens=1050.5000

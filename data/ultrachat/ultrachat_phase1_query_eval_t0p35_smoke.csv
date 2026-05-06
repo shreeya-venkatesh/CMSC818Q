@@ -1,0 +1,6 @@
+prompt_id,n_turns_before,n_turns_after,tokens_before,tokens_after,tokens_saved_pct,fidelity_proxy_cosine,n_prior,n_prior_dropped,similarity_threshold,embedding_model,encoding,split
+f0e37e9f7800261167ce91143f98f511f768847236f133f2d0aed60b444ebe57,8,6,652,611,6.29,0.9845,6,2,0.35,all-MiniLM-L6-v2,cl100k_base,train_sft
+f5025bdcae61bb77fd98a4d6cd6ba8e0199a098cfebcf6830f4a85e0d13a9e21,12,9,1449,750,48.24,0.5879,10,3,0.35,all-MiniLM-L6-v2,cl100k_base,train_sft
+6db663a4d2671b41e0038c43c39f79cf909b10987dc5954286228079c2c78207,8,8,2970,2970,0.0,1.0,6,0,0.35,all-MiniLM-L6-v2,cl100k_base,train_sft
+dd1afba7d2151b0695edea838378c8fd086d538e62a6643f67b24b7afeaf7f19,4,3,387,354,8.53,0.9726,2,1,0.35,all-MiniLM-L6-v2,cl100k_base,train_sft
+cbf683405d8fe0221a42560cec50307d5fa9efa160c49d6d9b2522278f335f56,8,5,2125,868,59.15,0.7083,6,3,0.35,all-MiniLM-L6-v2,cl100k_base,train_sft

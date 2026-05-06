@@ -1,0 +1,3 @@
+prompt_id,n_turns,tokens_before,tokens_after,tokens_saved_pct,n_prior,n_prior_dropped,similarity_threshold,embedding_model,encoding,split
+f0e37e9f7800261167ce91143f98f511f768847236f133f2d0aed60b444ebe57,8,652,652,0.0,6,0,0.25,all-MiniLM-L6-v2,cl100k_base,train_sft
+f5025bdcae61bb77fd98a4d6cd6ba8e0199a098cfebcf6830f4a85e0d13a9e21,12,1449,750,48.24,10,3,0.25,all-MiniLM-L6-v2,cl100k_base,train_sft

@@ -1,0 +1,24 @@
+\BOOKMARK [1][-]{section.1}{Introduction}{}% 1
+\BOOKMARK [1][-]{section.2}{System Design}{}% 2
+\BOOKMARK [2][-]{subsection.2.1}{Architecture Overview}{section.2}% 3
+\BOOKMARK [2][-]{subsection.2.2}{Phase 1: Query-Conditioned Semantic Filtering}{section.2}% 4
+\BOOKMARK [2][-]{subsection.2.3}{Phase 2: U-Shape Protection + Surprisal-Based Middle Filter}{section.2}% 5
+\BOOKMARK [2][-]{subsection.2.4}{Evaluation Framework}{section.2}% 6
+\BOOKMARK [2][-]{subsection.2.5}{Tokenization and Cost Estimation}{section.2}% 7
+\BOOKMARK [2][-]{subsection.2.6}{Infrastructure}{section.2}% 8
+\BOOKMARK [1][-]{section.3}{Datasets}{}% 9
+\BOOKMARK [1][-]{section.4}{Results}{}% 10
+\BOOKMARK [2][-]{subsection.4.1}{Token Reduction}{section.4}% 11
+\BOOKMARK [2][-]{subsection.4.2}{API Cost Reduction}{section.4}% 12
+\BOOKMARK [2][-]{subsection.4.3}{Answer Quality: Faithfulness and Accuracy}{section.4}% 13
+\BOOKMARK [2][-]{subsection.4.4}{Inference Latency Speedup}{section.4}% 14
+\BOOKMARK [2][-]{subsection.4.5}{Context Similarity Proxy}{section.4}% 15
+\BOOKMARK [1][-]{section.5}{Design Choices and Tradeoffs}{}% 16
+\BOOKMARK [2][-]{subsection.5.1}{Why a Two-Phase Architecture?}{section.5}% 17
+\BOOKMARK [2][-]{subsection.5.2}{Why Preserve Head and Tail?}{section.5}% 18
+\BOOKMARK [2][-]{subsection.5.3}{Why Qwen 2.5-0.5B as the Judge?}{section.5}% 19
+\BOOKMARK [2][-]{subsection.5.4}{Dataset Selection and Scope}{section.5}% 20
+\BOOKMARK [1][-]{section.6}{Limitations and Future Work}{}% 21
+\BOOKMARK [1][-]{section.7}{Summary}{}% 22
+\BOOKMARK [1][-]{appendix.A}{Experiment Configuration}{}% 23
+\BOOKMARK [1][-]{appendix.B}{Completed Runs}{}% 24

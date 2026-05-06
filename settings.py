@@ -1,0 +1,33 @@
+"""Paths and tokenizer name."""
+
+from __future__ import annotations
+
+from pathlib import Path
+
+PROJECT_ROOT = Path(__file__).resolve().parent
+
+ENCODING_NAME = "cl100k_base"
+HF_HOME = PROJECT_ROOT / ".hf"
+USD_PER_MILLION_INPUT_TOKENS = 0.15
+
+LONGBENCH_DIR = PROJECT_ROOT / "longbench"
+ULTRACHAT_DIR = PROJECT_ROOT / "ultrachat"
+GSM8K_DIR = PROJECT_ROOT / "gsm8k"
+GPQA_DIR = PROJECT_ROOT / "gpqa"
+MMLU_DIR = PROJECT_ROOT / "mmlu"
+NARRATIVEQA_DIR = PROJECT_ROOT / "narrativeqa"
+HOTPOTQA_DIR = PROJECT_ROOT / "hotpotqa"
+INFINITEBENCH_DIR = PROJECT_ROOT / "infinitebench"
+ZEROSCROLLS_DIR = PROJECT_ROOT / "zeroscrolls"
+QASPER_DIR = PROJECT_ROOT / "qasper"
+
+LONGBENCH_RESULTS_DIR = LONGBENCH_DIR / "results"
+ULTRACHAT_RESULTS_DIR = ULTRACHAT_DIR / "results"
+GSM8K_RESULTS_DIR = GSM8K_DIR / "results"
+GPQA_RESULTS_DIR = GPQA_DIR / "results"
+MMLU_RESULTS_DIR = MMLU_DIR / "results"
+NARRATIVEQA_RESULTS_DIR = NARRATIVEQA_DIR / "results"
+HOTPOTQA_RESULTS_DIR = HOTPOTQA_DIR / "results"
+INFINITEBENCH_RESULTS_DIR = INFINITEBENCH_DIR / "results"
+ZEROSCROLLS_RESULTS_DIR = ZEROSCROLLS_DIR / "results"
+QASPER_RESULTS_DIR = QASPER_DIR / "results"

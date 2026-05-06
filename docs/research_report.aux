@@ -1,0 +1,68 @@
+\relax 
+\providecommand\hyper@newdestlabel[2]{}
+\providecommand\HyperFirstAtBeginDocument{\AtBeginDocument}
+\HyperFirstAtBeginDocument{\ifx\hyper@anchor\@undefined
+\global\let\oldcontentsline\contentsline
+\gdef\contentsline#1#2#3#4{\oldcontentsline{#1}{#2}{#3}}
+\global\let\oldnewlabel\newlabel
+\gdef\newlabel#1#2{\newlabelxx{#1}#2}
+\gdef\newlabelxx#1#2#3#4#5#6{\oldnewlabel{#1}{{#2}{#3}}}
+\AtEndDocument{\ifx\hyper@anchor\@undefined
+\let\contentsline\oldcontentsline
+\let\newlabel\oldnewlabel
+\fi}
+\fi}
+\global\let\hyper@last\relax 
+\gdef\HyperFirstAtBeginDocument#1{#1}
+\providecommand\HyField@AuxAddToFields[1]{}
+\providecommand\HyField@AuxAddToCoFields[2]{}
+\@writefile{toc}{\contentsline {section}{\numberline {1}Introduction}{3}{section.1}}
+\@writefile{toc}{\contentsline {section}{\numberline {2}System Design}{3}{section.2}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {2.1}Architecture Overview}{3}{subsection.2.1}}
+\citation{liu2024lost}
+\@writefile{toc}{\contentsline {subsection}{\numberline {2.2}Phase 1: Query-Conditioned Semantic Filtering}{4}{subsection.2.2}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {2.3}Phase 2: U-Shape Protection + Surprisal-Based Middle Filter}{4}{subsection.2.3}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {2.4}Evaluation Framework}{5}{subsection.2.4}}
+\@writefile{toc}{\contentsline {paragraph}{Track A --- LLM Judge (open-ended tasks).}{5}{subsection.2.4}}
+\@writefile{toc}{\contentsline {paragraph}{Track B --- Deterministic Accuracy (MCQ tasks).}{5}{subsection.2.4}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {2.5}Tokenization and Cost Estimation}{5}{subsection.2.5}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {2.6}Infrastructure}{6}{subsection.2.6}}
+\@writefile{toc}{\contentsline {section}{\numberline {3}Datasets}{6}{section.3}}
+\@writefile{lot}{\contentsline {table}{\numberline {1}{\ignorespaces Dataset overview.\relax }}{6}{table.caption.1}}
+\providecommand*\caption@xref[2]{\@setref\relax\@undefined{#1}}
+\newlabel{tab:datasets}{{1}{6}{Dataset overview.\relax }{table.caption.1}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {4}Results}{7}{section.4}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {4.1}Token Reduction}{7}{subsection.4.1}}
+\@writefile{lot}{\contentsline {table}{\numberline {2}{\ignorespaces Token reduction results (Phase 2 pipeline, embed runs).\relax }}{7}{table.caption.2}}
+\newlabel{tab:token_reduction}{{2}{7}{Token reduction results (Phase 2 pipeline, embed runs).\relax }{table.caption.2}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {4.2}API Cost Reduction}{8}{subsection.4.2}}
+\@writefile{lot}{\contentsline {table}{\numberline {3}{\ignorespaces Estimated API cost savings (GPT-4o rate, \$0.15/1M input tokens).\relax }}{8}{table.caption.3}}
+\newlabel{tab:cost}{{3}{8}{Estimated API cost savings (GPT-4o rate, \$0.15/1M input tokens).\relax }{table.caption.3}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {4.3}Answer Quality: Faithfulness and Accuracy}{8}{subsection.4.3}}
+\@writefile{lot}{\contentsline {table}{\numberline {4}{\ignorespaces LLM judge faithfulness scores (Qwen 2.5-0.5B, 1--5 scale).\relax }}{8}{table.caption.4}}
+\newlabel{tab:faithfulness}{{4}{8}{LLM judge faithfulness scores (Qwen 2.5-0.5B, 1--5 scale).\relax }{table.caption.4}{}}
+\@writefile{lot}{\contentsline {table}{\numberline {5}{\ignorespaces LLM accuracy on MCQ datasets (full context vs.\ pruned context).\relax }}{9}{table.caption.5}}
+\newlabel{tab:accuracy}{{5}{9}{LLM accuracy on MCQ datasets (full context vs.\ pruned context).\relax }{table.caption.5}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {4.4}Inference Latency Speedup}{9}{subsection.4.4}}
+\@writefile{lot}{\contentsline {table}{\numberline {6}{\ignorespaces Inference latency on Qasper (1{,}000 rows, Qwen 2.5-0.5B).\relax }}{9}{table.caption.6}}
+\newlabel{tab:latency}{{6}{9}{Inference latency on Qasper (1{,}000 rows, Qwen 2.5-0.5B).\relax }{table.caption.6}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {4.5}Context Similarity Proxy}{9}{subsection.4.5}}
+\@writefile{lot}{\contentsline {table}{\numberline {7}{\ignorespaces Embedding cosine similarity: full context vs.\ pruned context.\relax }}{10}{table.caption.7}}
+\newlabel{tab:cosine}{{7}{10}{Embedding cosine similarity: full context vs.\ pruned context.\relax }{table.caption.7}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {5}Design Choices and Tradeoffs}{10}{section.5}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {5.1}Why a Two-Phase Architecture?}{10}{subsection.5.1}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {5.2}Why Preserve Head and Tail?}{10}{subsection.5.2}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {5.3}Why Qwen 2.5-0.5B as the Judge?}{11}{subsection.5.3}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {5.4}Dataset Selection and Scope}{11}{subsection.5.4}}
+\@writefile{toc}{\contentsline {section}{\numberline {6}Limitations and Future Work}{11}{section.6}}
+\@writefile{toc}{\contentsline {paragraph}{Pending results.}{11}{section.6}}
+\@writefile{toc}{\contentsline {paragraph}{BERTScore post-processing.}{11}{section.6}}
+\@writefile{toc}{\contentsline {paragraph}{Threshold sensitivity.}{11}{section.6}}
+\@writefile{toc}{\contentsline {paragraph}{Sentence segmentation quality.}{11}{section.6}}
+\@writefile{toc}{\contentsline {paragraph}{NarrativeQA limitation.}{12}{section.6}}
+\@writefile{toc}{\contentsline {section}{\numberline {7}Summary}{12}{section.7}}
+\bibcite{liu2024lost}{1}
+\@writefile{toc}{\contentsline {section}{\numberline {A}Experiment Configuration}{13}{appendix.A}}
+\@writefile{lot}{\contentsline {table}{\numberline {8}{\ignorespaces Model and hyperparameter configuration.\relax }}{13}{table.caption.8}}
+\@writefile{toc}{\contentsline {section}{\numberline {B}Completed Runs}{13}{appendix.B}}
+\@writefile{lot}{\contentsline {table}{\numberline {9}{\ignorespaces Status of all experimental runs as of 2026-05-05.\relax }}{13}{table.caption.9}}

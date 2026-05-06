@@ -1,0 +1,31 @@
+\contentsline {section}{\numberline {1}Introduction}{3}{section.1}
+\contentsline {section}{\numberline {2}System Design}{3}{section.2}
+\contentsline {subsection}{\numberline {2.1}Architecture Overview}{3}{subsection.2.1}
+\contentsline {subsection}{\numberline {2.2}Phase 1: Query-Conditioned Semantic Filtering}{4}{subsection.2.2}
+\contentsline {subsection}{\numberline {2.3}Phase 2: U-Shape Protection + Surprisal-Based Middle Filter}{4}{subsection.2.3}
+\contentsline {subsection}{\numberline {2.4}Evaluation Framework}{5}{subsection.2.4}
+\contentsline {paragraph}{Track A --- LLM Judge (open-ended tasks).}{5}{subsection.2.4}
+\contentsline {paragraph}{Track B --- Deterministic Accuracy (MCQ tasks).}{5}{subsection.2.4}
+\contentsline {subsection}{\numberline {2.5}Tokenization and Cost Estimation}{5}{subsection.2.5}
+\contentsline {subsection}{\numberline {2.6}Infrastructure}{6}{subsection.2.6}
+\contentsline {section}{\numberline {3}Datasets}{6}{section.3}
+\contentsline {section}{\numberline {4}Results}{7}{section.4}
+\contentsline {subsection}{\numberline {4.1}Token Reduction}{7}{subsection.4.1}
+\contentsline {subsection}{\numberline {4.2}API Cost Reduction}{8}{subsection.4.2}
+\contentsline {subsection}{\numberline {4.3}Answer Quality: Faithfulness and Accuracy}{8}{subsection.4.3}
+\contentsline {subsection}{\numberline {4.4}Inference Latency Speedup}{9}{subsection.4.4}
+\contentsline {subsection}{\numberline {4.5}Context Similarity Proxy}{9}{subsection.4.5}
+\contentsline {section}{\numberline {5}Design Choices and Tradeoffs}{10}{section.5}
+\contentsline {subsection}{\numberline {5.1}Why a Two-Phase Architecture?}{10}{subsection.5.1}
+\contentsline {subsection}{\numberline {5.2}Why Preserve Head and Tail?}{10}{subsection.5.2}
+\contentsline {subsection}{\numberline {5.3}Why Qwen 2.5-0.5B as the Judge?}{11}{subsection.5.3}
+\contentsline {subsection}{\numberline {5.4}Dataset Selection and Scope}{11}{subsection.5.4}
+\contentsline {section}{\numberline {6}Limitations and Future Work}{11}{section.6}
+\contentsline {paragraph}{Pending results.}{11}{section.6}
+\contentsline {paragraph}{BERTScore post-processing.}{11}{section.6}
+\contentsline {paragraph}{Threshold sensitivity.}{11}{section.6}
+\contentsline {paragraph}{Sentence segmentation quality.}{11}{section.6}
+\contentsline {paragraph}{NarrativeQA limitation.}{12}{section.6}
+\contentsline {section}{\numberline {7}Summary}{12}{section.7}
+\contentsline {section}{\numberline {A}Experiment Configuration}{13}{appendix.A}
+\contentsline {section}{\numberline {B}Completed Runs}{13}{appendix.B}

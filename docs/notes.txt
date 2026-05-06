@@ -1,0 +1,4 @@
+- Before calling the LLM --> embed the current query into a vector 
+- Embed each middle turn(messages in the conversation that are not the very first nor the very latest ones) into vectors --> compute cosine similarility between query and each turn 
+- Keep the most similar turns, drop the least simlar ones 
+- The above idea is for "task aware" pruning --> you keep what is relevant now, not what is globally frequent/important

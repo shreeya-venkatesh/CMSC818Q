@@ -1,0 +1,8 @@
+split=train_sft
+n=2
+similarity_threshold=0.25
+keep_first_prior=1
+embedding_model=all-MiniLM-L6-v2
+total_tokens_before=2101
+total_tokens_after=1402
+mean_tokens_saved_pct=24.1200

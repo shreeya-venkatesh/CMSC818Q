@@ -1,0 +1,10 @@
+=== UltraChat Phase 1 (Query-Conditioned) ===
+rows=5
+split=train_sft
+similarity_threshold=0.35
+embedding_model=all-MiniLM-L6-v2
+total_tokens_before=7583
+total_tokens_after=5553
+overall_token_reduction_pct=26.7704
+mean_tokens_saved_pct=24.4420
+mean_fidelity_proxy_cosine=0.8507

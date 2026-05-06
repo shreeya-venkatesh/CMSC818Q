@@ -1,0 +1,17 @@
+.venv_gpu/
+.hf/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Local runtime artifacts
+logs/
+.tmp_tiktoken/
+
+# Large result artifacts generated during runs
+**/results/*.csv
+**/results/*.txt
+**/results/*.json
+
+# Notebook checkpoints
+.ipynb_checkpoints/

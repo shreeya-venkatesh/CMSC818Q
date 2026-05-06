@@ -1,0 +1,21 @@
+_id,domain,tokens_before,tokens_after,tokens_saved_pct,sentences_total,sentences_kept,gold_answer,pred_full_proxy,pred_pruned_proxy,acc_full_proxy,acc_pruned_proxy,embedding_model,similarity_threshold
+66fcffd9bb02136c067c94c5,Long In-context Learning,29021,468,98.39,1316,17,D,D,D,1,1,all-MiniLM-L6-v2,0.45
+66f36490821e116aacb2cc22,Single-Document QA,26741,4426,83.45,2340,375,D,B,B,0,0,all-MiniLM-L6-v2,0.45
+66f94f9ebb02136c067c4fde,Multi-Document QA,25144,2999,88.07,3066,353,D,C,C,0,0,all-MiniLM-L6-v2,0.45
+6723a1ccbb02136c067d70b3,Single-Document QA,31802,311,99.02,1514,2,D,B,B,0,0,all-MiniLM-L6-v2,0.45
+66ebed525a08c7b9b35e1cb4,Single-Document QA,23867,533,97.77,2116,31,B,C,C,0,0,all-MiniLM-L6-v2,0.45
+670aac92bb02136c067d218a,Single-Document QA,29770,79,99.73,1784,1,D,B,B,0,0,all-MiniLM-L6-v2,0.45
+671b3cabbb02136c067d5252,Long-dialogue History Understanding,30461,51,99.83,2925,1,B,A,A,0,0,all-MiniLM-L6-v2,0.45
+66fa208bbb02136c067c5fc1,Code Repository Understanding,36400,149,99.59,3326,6,B,A,A,0,0,all-MiniLM-L6-v2,0.45
+66ec0c4c821e116aacb1994a,Multi-Document QA,29806,142,99.52,2745,6,D,C,D,0,1,all-MiniLM-L6-v2,0.45
+66f920d8bb02136c067c4b81,Single-Document QA,26633,169,99.37,709,3,C,B,C,0,1,all-MiniLM-L6-v2,0.45
+66ec56dd821e116aacb1cd0e,Code Repository Understanding,30268,524,98.27,2892,33,C,B,B,0,0,all-MiniLM-L6-v2,0.45
+6725dc28bb02136c067d8555,Long In-context Learning,26493,214,99.19,1195,1,D,D,D,1,1,all-MiniLM-L6-v2,0.45
+66ebd55f5a08c7b9b35e0698,Single-Document QA,31447,263,99.16,2959,22,A,A,A,1,1,all-MiniLM-L6-v2,0.45
+670cf1c0bb02136c067d26e5,Single-Document QA,27418,335,98.78,1604,12,A,C,C,0,0,all-MiniLM-L6-v2,0.45
+66ec3fa7821e116aacb1c75d,Long In-context Learning,29466,134,99.55,4277,2,B,A,D,0,0,all-MiniLM-L6-v2,0.45
+66ed875e821e116aacb2023e,Multi-Document QA,28383,100,99.65,2844,2,A,C,C,0,0,all-MiniLM-L6-v2,0.45
+66f8c9febb02136c067c4511,Multi-Document QA,25108,255,98.98,1849,1,C,B,B,0,0,all-MiniLM-L6-v2,0.45
+67239fd9bb02136c067d6ff7,Single-Document QA,30792,702,97.72,1214,9,A,B,B,0,0,all-MiniLM-L6-v2,0.45
+66f61d7dbb02136c067c1802,Multi-Document QA,33830,633,98.13,2531,55,D,D,D,1,1,all-MiniLM-L6-v2,0.45
+66f3f46f821e116aacb2ff5d,Multi-Document QA,35702,1517,95.75,3409,143,B,C,C,0,0,all-MiniLM-L6-v2,0.45
